@@ -21,12 +21,12 @@
     "isbot": "5.1.26",
     "react": "19.0.0",
     "react-dom": "19.0.0",
-    "react-router": "7.6.3"
+    "react-router": "7.18.5"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.7.5",
     "@cloudflare/workers-types": "^4.20250425.0",
-    "@react-router/dev": "7.6.3",
+    "@react-router/dev": "7.18.7",
     "@tailwindcss/vite": "4.1.4",
     "@types/node": "24.0.4",
     "@types/react": "19.0.10",
